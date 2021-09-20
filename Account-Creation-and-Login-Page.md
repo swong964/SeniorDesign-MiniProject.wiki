@@ -1,0 +1,3 @@
+Users can first make an account by clicking on the Sign-Up button on the Login Page. On this page, they can enter their name, email, and password for their account that gets stored in the Firestore database in the onRegisterPress function.
+
+Once their account has can be created, users can log in with their email and password if they are revisiting the app and their user information gets sent to the Home Screen in the parameter user.
